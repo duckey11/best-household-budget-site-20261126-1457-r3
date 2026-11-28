@@ -259,7 +259,7 @@ export function renderInsights() {
   const ins = computeInsights();
   const dayLabel = new Date(ins.priciest[0] + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
   return '' +
-    '<section class="page-head"><h1>Insights</h1><p>Computed from the November data, not written by hand. Every number below can be checked on the page it names.</p></section>' +
+    '<section class="page-head"><h1>Insights</h1><p>Every finding below is calculated from the November numbers, and each one names the page where you can check its math.</p></section>' +
     '<section class="insights-grid">' +
     insightCard('Biggest spend: ' + ins.biggest.name,
       'Housing cost <strong>' + money(ins.biggest.spent) + '</strong> in November, <strong>' + pct((ins.biggest.spent / NOV_SPENT) * 100) + '</strong> of the ' + money(NOV_SPENT) + ' total. Check it on the <a href="#/budgets">Budgets page</a>.') +
